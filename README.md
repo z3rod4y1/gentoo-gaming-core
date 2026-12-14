@@ -1,0 +1,1 @@
+# gentoo-gaming-core
