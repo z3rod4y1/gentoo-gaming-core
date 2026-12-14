@@ -72,12 +72,10 @@
 
 ## ⬇️ Как скачать конфиг
 
-Замените `USER` и `REPO` на имя аккаунта и репозитория:
-
 ```bash
-wget https://raw.githubusercontent.com/USER/REPO/main/gaming.config
+wget https://raw.githubusercontent.com/z3rod4y1/gentoo-gaming-core/main/gaming.config
 # или
-curl -LO https://raw.githubusercontent.com/USER/REPO/main/gaming.config
+curl -LO https://raw.githubusercontent.com/z3rod4y1/gentoo-gaming-core/main/gaming.config
 ```
 
 ---
